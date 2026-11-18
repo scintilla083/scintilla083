@@ -28,9 +28,5 @@ artifact: the exact bytes that trip a signature, the exact hop a transfer took.
   ([PR #123](https://github.com/taviso/loadlibrary/pull/123), merged): fixed
   engine boot for current (2024+ signed) Defender engines so the latest
   definitions load on Linux again.
-- **[Windfall-Scanner](https://github.com/scintilla083/Windfall-Scanner)** —
-  unauthenticated RCE exploit chain for Windmill & Nextcloud Flow
-  (CVE-2026-29059): path traversal → credential leak → PostgreSQL heap dump →
-  Nextcloud AppAPI takeover.
 - **[Telegram_API_Ru](https://github.com/scintilla083/Telegram_API_Ru)** —
   a full Russian-language reference for the Telegram API.
