@@ -20,6 +20,14 @@ artifact: the exact bytes that trip a signature, the exact hop a transfer took.
 
 ### Selected work
 
+- **[masquerader](https://github.com/scintilla083/masquerader)** — a WalletConnect
+  v2 wallet simulator for drainer research and dapp debugging. Connects to a site
+  as any address, logs and decodes every request, and can answer with a fake
+  signature to see what the site asks for next. Holds no keys. Built-in MCP server
+  for AI agents. Rust.
+- **[tron-vanity](https://github.com/scintilla083/tron-vanity)** — a TRON vanity
+  address generator with a CUDA backend: 335M keys/s on a laptop RTX 2050. Every
+  hit is re-derived from its private key before it is printed. Rust.
 - **[mpcheck](https://github.com/scintilla083/mpcheck)** — a gocheck-style
   Windows Defender signature locator for Linux. Drives the real `mpengine.dll`
   through [loadlibrary](https://github.com/taviso/loadlibrary) and bisects a
@@ -28,5 +36,3 @@ artifact: the exact bytes that trip a signature, the exact hop a transfer took.
   ([PR #123](https://github.com/taviso/loadlibrary/pull/123), merged): fixed
   engine boot for current (2024+ signed) Defender engines so the latest
   definitions load on Linux again.
-- **[Telegram_API_Ru](https://github.com/scintilla083/Telegram_API_Ru)** —
-  a full Russian-language reference for the Telegram API.
